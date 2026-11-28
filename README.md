@@ -1,6 +1,6 @@
-# Mobile App Tests with Appium
+# Storefront Mobile Appium Suite
 
-![CI](https://github.com/Belaalos/mobile-app-appium-tests/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/Belaalos/storefront-mobile-appium-suite/actions/workflows/ci.yml/badge.svg)
 
 Android UI tests for the Sauce Labs [My Demo App](https://github.com/saucelabs/my-demo-app-android) built with Appium 2 (UiAutomator2), Python and pytest, using the Page Object Model.
 
